@@ -154,4 +154,3 @@ erDiagram
 2. Загрузите их в SQLite: `python scripts/load_data.py data`. Появится файл `olist.db`.
 3. Откройте `olist.db` в DB Browser for SQLite или DBeaver и выполните запросы из [sql/analysis.sql](sql/analysis.sql).
 
-Данные Olist распространяются по лицензии CC BY-NC-SA 4.0, поэтому в репозиторий они не включены.
