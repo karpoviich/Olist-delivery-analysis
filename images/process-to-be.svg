@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="570" viewBox="0 0 1380 570" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<rect width="1380" height="570" fill="#fff"/>
+<text x="20" y="32" font-size="18" font-weight="bold" fill="#222">Уведомления о задержке доставки: процесс TO-BE (BPMN)</text>
+<rect x="20" y="60" width="1340" height="120" fill="none" stroke="#888"/>
+<rect x="20" y="60" width="40" height="120" fill="#f2f2f2" stroke="#888"/>
+<text transform="translate(45.0,120) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Покупатель</text>
+<rect x="20" y="180" width="1340" height="120" fill="none" stroke="#888"/>
+<rect x="20" y="180" width="40" height="120" fill="#f2f2f2" stroke="#888"/>
+<text transform="translate(45.0,240) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Система</text>
+<rect x="20" y="300" width="1340" height="120" fill="none" stroke="#888"/>
+<rect x="20" y="300" width="40" height="120" fill="#f2f2f2" stroke="#888"/>
+<text transform="translate(45.0,360) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Продавец</text>
+<rect x="20" y="420" width="1340" height="120" fill="none" stroke="#888"/>
+<rect x="20" y="420" width="40" height="120" fill="#f2f2f2" stroke="#888"/>
+<text transform="translate(45.0,480) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Поддержка</text>
+<rect x="125.0" y="210.0" width="150" height="60" rx="10" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<text x="200" y="237" text-anchor="middle" font-size="11.5" fill="#222">Проверить заказ</text>
+<text x="200" y="251" text-anchor="middle" font-size="11.5" fill="#222">(раз в час)</text>
+<rect x="395.0" y="210.0" width="150" height="60" rx="10" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<text x="470" y="230" text-anchor="middle" font-size="11.5" fill="#222">Напомнить продавцу,</text>
+<text x="470" y="244" text-anchor="middle" font-size="11.5" fill="#222">предупредить</text>
+<text x="470" y="258" text-anchor="middle" font-size="11.5" fill="#222">покупателя</text>
+<rect x="535.0" y="330.0" width="150" height="60" rx="10" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<text x="610" y="357" text-anchor="middle" font-size="11.5" fill="#222">Передать заказ</text>
+<text x="610" y="371" text-anchor="middle" font-size="11.5" fill="#222">в доставку</text>
+<rect x="825.0" y="210.0" width="150" height="60" rx="10" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<text x="900" y="230" text-anchor="middle" font-size="11.5" fill="#222">Сообщить покупателю</text>
+<text x="900" y="244" text-anchor="middle" font-size="11.5" fill="#222">о задержке</text>
+<text x="900" y="258" text-anchor="middle" font-size="11.5" fill="#222">и новой дате</text>
+<rect x="965.0" y="450.0" width="150" height="60" rx="10" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<text x="1040" y="477" text-anchor="middle" font-size="11.5" fill="#222">Разобрать</text>
+<text x="1040" y="491" text-anchor="middle" font-size="11.5" fill="#222">застрявший заказ</text>
+<rect x="1105.0" y="90.0" width="150" height="60" rx="10" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<text x="1180" y="117" text-anchor="middle" font-size="11.5" fill="#222">Получить заказ,</text>
+<text x="1180" y="131" text-anchor="middle" font-size="11.5" fill="#222">оставить отзыв</text>
+<polygon points="315,240 340,215 365,240 340,265" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<path d="M332 232L348 248M348 232L332 248" stroke="#333" stroke-width="2.5"/>
+<text x="340" y="282" text-anchor="middle" font-size="11" fill="#444">Передан в доставку</text>
+<text x="340" y="296" text-anchor="middle" font-size="11" fill="#444">до срока продавца?</text>
+<polygon points="735,240 760,215 785,240 760,265" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<path d="M752 232L768 248M768 232L752 248" stroke="#333" stroke-width="2.5"/>
+<text x="768" y="284" text-anchor="start" font-size="11" fill="#444">Доставлен до</text>
+<text x="768" y="298" text-anchor="start" font-size="11" fill="#444">обещанной даты?</text>
+<polygon points="1015,240 1040,215 1065,240 1040,265" fill="#fff" stroke="#333" stroke-width="1.3"/>
+<path d="M1032 232L1048 248M1048 232L1032 248" stroke="#333" stroke-width="2.5"/>
+<text x="1040" y="190" text-anchor="middle" font-size="11" fill="#444">Просрочка больше</text>
+<text x="1040" y="204" text-anchor="middle" font-size="11" fill="#444">30 дней?</text>
+<circle cx="90" cy="120" r="16" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="112" y="100" text-anchor="start" font-size="11" fill="#444">Заказ оплачен</text>
+<circle cx="1300" cy="120" r="16" fill="#fff" stroke="#333" stroke-width="4"/>
+<text x="1300" y="154" text-anchor="middle" font-size="11" fill="#444">Заказ получен</text>
+<circle cx="1180" cy="480" r="16" fill="#fff" stroke="#333" stroke-width="4"/>
+<text x="1180" y="514" text-anchor="middle" font-size="11" fill="#444">Заказ разобран</text>
+<path d="M90 136 L90 240 L125 240" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M275 240 L315 240" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M365 240 L395 240" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="372" y="234" text-anchor="start" font-size="11" fill="#444">нет</text>
+<path d="M470 270 L470 360 L535 360" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M685 360 L760 360 L760 265" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M340 215 L340 194 L715 194 L715 240 L735 240" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="346" y="210" text-anchor="start" font-size="11" fill="#444">да</text>
+<path d="M760 215 L760 120 L1105 120" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="766" y="200" text-anchor="start" font-size="11" fill="#444">да</text>
+<path d="M785 240 L825 240" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="792" y="234" text-anchor="start" font-size="11" fill="#444">нет</text>
+<path d="M975 240 L1015 240" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1065 240 L1180 240 L1180 150" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="1072" y="234" text-anchor="start" font-size="11" fill="#444">нет</text>
+<path d="M1040 265 L1040 450" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="1046" y="288" text-anchor="start" font-size="11" fill="#444">да</text>
+<path d="M1255 120 L1284 120" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1115 480 L1164 480" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+</svg>
